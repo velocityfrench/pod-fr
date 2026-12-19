@@ -1,0 +1,31 @@
+{
+ "brand": "VELOCITY FRENCH",
+ "language": "French",
+ "native_label": "FRANÇAIS",
+ "level": "A2",
+ "speaking": "parle",
+ "listening": "écoute",
+ "host1": "SOPHIE",
+ "host2": "THOMAS",
+ "site": "velocityfrench.com",
+ "accent": [
+  125,
+  211,
+  252
+ ],
+ "accent2": [
+  59,
+  110,
+  230
+ ],
+ "text_keys": [
+  "french",
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "fr"
+}
